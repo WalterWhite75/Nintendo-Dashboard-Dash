@@ -63,7 +63,8 @@ Le dashboard comporte **3 onglets principaux** :
 ---
 
 ##  Arborescence du projet
-DashNintendo/
+
+-DashNintendo/
 ├── DashBoardNintendo.py        # Script principal contenant le dashboard Dash/Plotly
 ├── vgsales.csv                 # Dataset des ventes de jeux vidéo (1980–2020)
 ├── Nintendo.png                # Logo utilisé dans l’en-tête du dashboard
